@@ -27,3 +27,8 @@ Actionタブよりビルドの進捗が確認できる
 
 問題なくビルドが完了するとReleaseページ内のAssetにビルドが表示される
 ![Untitled 5](https://github.com/OMUCAI/PyTCT/assets/22361873/db51e2e6-5a79-47f6-a6ce-5a4575a3dc5a)
+
+## リリース後のDocker Image更新
+
+研究室で利用しているJupyter用のDocker Imageリポジトリに移動し、上記手順と同様に新しいReleaseを作成してください。
+自動的に新しいバージョンのPiTCTが含まれたDocker Imageのビルドが実施されます。
