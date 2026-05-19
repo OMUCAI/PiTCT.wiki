@@ -30,5 +30,5 @@ Actionタブよりビルドの進捗が確認できる
 
 ## リリース後のDocker Image更新
 
-研究室で利用しているJupyter用のDocker Imageリポジトリに移動し、上記手順と同様に新しいReleaseを作成してください。
+研究室で利用しているJupyter用の[Docker Imageリポジトリ](https://github.com/OMUCAI/jupyter-images)に移動し、上記手順と同様に新しいReleaseを作成してください。
 自動的に新しいバージョンのPiTCTが含まれたDocker Imageのビルドが実施されます。
